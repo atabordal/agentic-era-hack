@@ -1,0 +1,90 @@
+{
+  "customer_id": "69b4bdbe-38bd-5a80-8d7b-004afff8eef2",
+  "personal": {
+    "full_name": "Paul Finley",
+    "dob": "1975-10-23",
+    "age": 49,
+    "gender": "male",
+    "contact": {
+      "email": "susanmendoza@example.com",
+      "phone": "001-795-368-7833x9187"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "88398 Franklin Walk",
+    "city": "Wilsonborough",
+    "state": "Virginia",
+    "zip": "76935",
+    "country": "Liechtenstein"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 29000,
+    "credit_score": 611,
+    "accounts": [
+      "GB17IULW30174268414593"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2023-04-11",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_term",
+        "product_id": "62af71e8-4386-5b09-a118-1a8b7754193e",
+        "opened_date": "2025-08-29",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2025-07-30",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2020-10-20",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "got married"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-10",
+    "devices": [
+      "Linux"
+    ],
+    "app_sessions": 18,
+    "recent_searches": [
+      "Available insurance",
+      "Loan application",
+      "Update personal information",
+      "Transaction history"
+    ]
+  }
+}

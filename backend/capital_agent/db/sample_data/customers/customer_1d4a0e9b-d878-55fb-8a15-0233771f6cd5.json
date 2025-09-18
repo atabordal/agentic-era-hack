@@ -1,0 +1,91 @@
+{
+  "customer_id": "1d4a0e9b-d878-55fb-8a15-0233771f6cd5",
+  "personal": {
+    "full_name": "David Grant",
+    "dob": "1982-08-28",
+    "age": 43,
+    "gender": "male",
+    "contact": {
+      "email": "stephanie15@example.com",
+      "phone": "+1-547-533-8484x2199"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "833 Craig Isle",
+    "city": "Garciaberg",
+    "state": "Alabama",
+    "zip": "72636",
+    "country": "Vanuatu"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 44000,
+    "credit_score": 340,
+    "accounts": [
+      "GB39WWPK75844198665240"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2022-08-14",
+        "status": "inactive",
+        "balance": 3878.7,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2023-03-28",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_universal",
+        "product_id": "bc6ff754-83b4-5f4a-b7f9-ed4809a79ded",
+        "opened_date": "2023-03-01",
+        "status": "active",
+        "balance": 64025.17,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_hedge",
+        "product_id": "762c1512-4b86-57f2-b5a1-b70abc825582",
+        "opened_date": "2022-06-20",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-05",
+    "devices": [
+      "Windows",
+      "Android",
+      "iOS"
+    ],
+    "app_sessions": 38,
+    "recent_searches": [
+      "Update personal information",
+      "Available insurance",
+      "Account statement"
+    ]
+  }
+}

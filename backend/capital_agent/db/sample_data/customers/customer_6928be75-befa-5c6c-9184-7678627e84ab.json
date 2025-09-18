@@ -1,0 +1,97 @@
+{
+  "customer_id": "6928be75-befa-5c6c-9184-7678627e84ab",
+  "personal": {
+    "full_name": "Sherry Woods",
+    "dob": "1994-02-19",
+    "age": 31,
+    "gender": "male",
+    "contact": {
+      "email": "evanscarrie@example.com",
+      "phone": "978-687-2874x3152"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "54932 Wilcox Passage",
+    "city": "Christopherville",
+    "state": "Idaho",
+    "zip": "18931",
+    "country": "Lesotho"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 56000,
+    "credit_score": 531,
+    "accounts": [
+      "GB03KJUB19380262067240"
+    ],
+    "products": [
+      {
+        "product_name": "life insurance_universal",
+        "product_id": "bc6ff754-83b4-5f4a-b7f9-ed4809a79ded",
+        "opened_date": "2022-05-27",
+        "status": "active",
+        "balance": 26440.04,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2023-02-24",
+        "status": "inactive",
+        "balance": 3732.8,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "changed career",
+      "graduated from university"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "6ea596d9-c25a-5382-9784-fb1224ded971",
+      "loan_date": [
+        "2022-10-25"
+      ],
+      "amount": 18922.98,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 1.19,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "ac3fcfa8-1e69-58a1-a0a7-b5c250ab45b5",
+      "loan_date": [
+        "2020-10-06"
+      ],
+      "amount": 27292.04,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 6.16,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-29",
+    "devices": [
+      "Windows",
+      "MacOS",
+      "Linux"
+    ],
+    "app_sessions": 48,
+    "recent_searches": [
+      "Update personal information"
+    ]
+  }
+}

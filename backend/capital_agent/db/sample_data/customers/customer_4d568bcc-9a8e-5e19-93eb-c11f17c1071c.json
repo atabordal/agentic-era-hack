@@ -1,0 +1,86 @@
+{
+  "customer_id": "4d568bcc-9a8e-5e19-93eb-c11f17c1071c",
+  "personal": {
+    "full_name": "Isabella Nunez",
+    "dob": "1982-01-09",
+    "age": 43,
+    "gender": "female",
+    "contact": {
+      "email": "lorraineallen@example.net",
+      "phone": "001-913-207-5626x368"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "385 Fox Island",
+    "city": "South Rhonda",
+    "state": "Michigan",
+    "zip": "72102",
+    "country": "Guinea"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 96000,
+    "credit_score": 734,
+    "accounts": [
+      "GB24JZXW09749930972896"
+    ],
+    "products": [
+      {
+        "product_name": "mortgage_FHA",
+        "product_id": "0ad752e6-6229-5c35-95cd-d7ebaab96059",
+        "opened_date": "2024-04-01",
+        "status": "inactive",
+        "balance": 3334.2,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2025-09-02",
+        "status": "inactive",
+        "balance": 3388.05,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "retired",
+      "bought a house"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "90358547-dffd-541e-85cf-9009e0d7c2cc",
+      "loan_date": [
+        "2022-12-15"
+      ],
+      "amount": 10761.63,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 12.95,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-15",
+    "devices": [
+      "Android"
+    ],
+    "app_sessions": 49,
+    "recent_searches": [
+      "Transaction history",
+      "Loan application",
+      "Update personal information"
+    ]
+  }
+}

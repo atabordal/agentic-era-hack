@@ -1,0 +1,62 @@
+{
+  "customer_id": "d012fe85-ab07-5077-a754-e68c5a405879",
+  "personal": {
+    "full_name": "Jessica Khan",
+    "dob": "1950-04-07",
+    "age": 75,
+    "gender": "female",
+    "contact": {
+      "email": "andersoncolin@example.com",
+      "phone": "985-923-9868x00025"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "825 Martin Ridges",
+    "city": "Brittneyhaven",
+    "state": "North Carolina",
+    "zip": "70275",
+    "country": "Liechtenstein"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 125000,
+    "credit_score": 484,
+    "accounts": [
+      "GB38YMLB60983584168784"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_standard",
+        "product_id": "e4a20862-6afe-57f3-aeb0-23f9b4126014",
+        "opened_date": "2023-10-26",
+        "status": "inactive",
+        "balance": 1792.32,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-31",
+    "devices": [
+      "Linux"
+    ],
+    "app_sessions": 49,
+    "recent_searches": [
+      "Available insurance",
+      "Transaction history"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "customer_id": "e48201da-3773-58da-a41f-57e2ed0d1287",
+  "personal": {
+    "full_name": "Melissa Marquez",
+    "dob": "1986-05-29",
+    "age": 39,
+    "gender": "female",
+    "contact": {
+      "email": "heathchad@example.org",
+      "phone": "373-382-9973x763"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "6670 Bruce Stream Suite 133",
+    "city": "New Shane",
+    "state": "Nevada",
+    "zip": "24551",
+    "country": "Fiji"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 112000,
+    "credit_score": 524,
+    "accounts": [
+      "GB96QODH31509839301031"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_tax-free",
+        "product_id": "31da2e97-0a8d-500b-9601-a38536fb8e5b",
+        "opened_date": "2024-02-06",
+        "status": "active",
+        "balance": 27223.14,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_variable-rate",
+        "product_id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+        "opened_date": "2023-11-19",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_universal",
+        "product_id": "bc6ff754-83b4-5f4a-b7f9-ed4809a79ded",
+        "opened_date": "2024-06-07",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "d42b77a2-c22b-5e0f-84af-b2cbdce9483c",
+      "loan_date": [
+        "2022-10-31"
+      ],
+      "amount": 25182.28,
+      "balance": 22034.31,
+      "status": "active",
+      "interest_rate": 3.14,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "6419e065-57fa-53c2-9162-d5f4bb240527",
+      "loan_date": [
+        "2021-05-07"
+      ],
+      "amount": 8839.12,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 9.35,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-07",
+    "devices": [
+      "MacOS",
+      "Linux"
+    ],
+    "app_sessions": 68,
+    "recent_searches": [
+      "Transaction history",
+      "Bank transfer",
+      "Update personal information"
+    ]
+  }
+}

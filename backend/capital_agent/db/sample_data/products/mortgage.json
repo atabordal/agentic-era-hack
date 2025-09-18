@@ -1,0 +1,26 @@
+{
+  "mortgage_fixed-rate": {
+    "id": "7976bcca-9b75-54a1-874e-38a050783b82",
+    "type": "mortgage",
+    "subtype": "fixed-rate",
+    "description": "Mortgage with a fixed interest rate over the term."
+  },
+  "mortgage_variable-rate": {
+    "id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+    "type": "mortgage",
+    "subtype": "variable-rate",
+    "description": "Mortgage with interest rate that changes over time."
+  },
+  "mortgage_interest-only": {
+    "id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+    "type": "mortgage",
+    "subtype": "interest-only",
+    "description": "Mortgage where only interest is paid initially."
+  },
+  "mortgage_FHA": {
+    "id": "0ad752e6-6229-5c35-95cd-d7ebaab96059",
+    "type": "mortgage",
+    "subtype": "FHA",
+    "description": "Government-backed mortgage with lower down payments."
+  }
+}

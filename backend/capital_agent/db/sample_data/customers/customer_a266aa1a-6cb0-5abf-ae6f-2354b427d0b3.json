@@ -1,0 +1,90 @@
+{
+  "customer_id": "a266aa1a-6cb0-5abf-ae6f-2354b427d0b3",
+  "personal": {
+    "full_name": "Laura Harrison",
+    "dob": "1956-09-08",
+    "age": 69,
+    "gender": "female",
+    "contact": {
+      "email": "kimberlyjames@example.com",
+      "phone": "496-549-9091x3341"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "120 Hayes Ranch",
+    "city": "Carterbury",
+    "state": "Maine",
+    "zip": "93163",
+    "country": "Finland"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 69000,
+    "credit_score": 708,
+    "accounts": [
+      "GB51IPDC67190229413186"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2024-06-14",
+        "status": "inactive",
+        "balance": 795.99,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_high-yield",
+        "product_id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+        "opened_date": "2023-08-09",
+        "status": "inactive",
+        "balance": 4360.83,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2022-04-10",
+        "status": "active",
+        "balance": 20757.71,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2021-02-21",
+        "status": "inactive",
+        "balance": 1525.95,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "retired"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-20",
+    "devices": [
+      "Windows",
+      "MacOS"
+    ],
+    "app_sessions": 87,
+    "recent_searches": [
+      "Bank transfer",
+      "Update personal information",
+      "Loan application"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "customer_id": "dde16bfb-d6fe-58d9-9746-589029be1ecc",
+  "personal": {
+    "full_name": "Matthew Fernandez",
+    "dob": "1987-02-27",
+    "age": 38,
+    "gender": "male",
+    "contact": {
+      "email": "smoore@example.org",
+      "phone": "4982050097"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "19136 Shelly Port",
+    "city": "New Brooke",
+    "state": "South Carolina",
+    "zip": "11246",
+    "country": "Italy"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 65000,
+    "credit_score": 819,
+    "accounts": [
+      "GB96CYHF67736026064746"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2020-10-30",
+        "status": "active",
+        "balance": 45918.65,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "822430f9-8f3d-5462-a6b1-e4dcb46454f2",
+      "loan_date": [
+        "2025-09-02"
+      ],
+      "amount": 15623.79,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 3.14,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "5d048e21-8f36-59c8-943a-dc033242aee7",
+      "loan_date": [
+        "2025-07-07"
+      ],
+      "amount": 38363.03,
+      "balance": 24515.9,
+      "status": "active",
+      "interest_rate": 7.84,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "transaction",
+        "severity": "low",
+        "message": "Unusual transaction pattern observed.",
+        "alert_date": "2025-06-04",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-11",
+    "devices": [
+      "Windows"
+    ],
+    "app_sessions": 40,
+    "recent_searches": [
+      "Bank transfer",
+      "Account statement"
+    ]
+  }
+}

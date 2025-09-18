@@ -1,0 +1,99 @@
+{
+  "customer_id": "25d23967-33ce-53c2-a318-c73f995fd1bd",
+  "personal": {
+    "full_name": "Dylan Miller",
+    "dob": "1994-09-15",
+    "age": 31,
+    "gender": "male",
+    "contact": {
+      "email": "gabriellecameron@example.org",
+      "phone": "505.964.1395"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "724 John Points Suite 969",
+    "city": "Coxberg",
+    "state": "North Carolina",
+    "zip": "65187",
+    "country": "Bermuda"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 137000,
+    "credit_score": 849,
+    "accounts": [
+      "GB60OULF55341928327648"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_regular",
+        "product_id": "7b79a789-49e0-564d-92c5-9e3418a9d8cc",
+        "opened_date": "2022-09-08",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_FHA",
+        "product_id": "0ad752e6-6229-5c35-95cd-d7ebaab96059",
+        "opened_date": "2021-07-25",
+        "status": "inactive",
+        "balance": 1389.36,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_rewards",
+        "product_id": "109d9a01-ab2d-50d0-a4dd-ea4640e23ecf",
+        "opened_date": "2023-12-10",
+        "status": "inactive",
+        "balance": 511.05,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_joint",
+        "product_id": "a0640ba8-ff33-5d77-a0d7-1a366be9f9e9",
+        "opened_date": "2023-01-26",
+        "status": "active",
+        "balance": 36538.96,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "03ecc499-eabf-590e-b371-fe074d1c42d9",
+      "loan_date": [
+        "2021-08-21"
+      ],
+      "amount": 4861.21,
+      "balance": 4861.21,
+      "status": "pending",
+      "interest_rate": 12.61,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-24",
+    "devices": [
+      "Windows",
+      "Android",
+      "Linux"
+    ],
+    "app_sessions": 9,
+    "recent_searches": [
+      "Update personal information"
+    ]
+  }
+}

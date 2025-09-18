@@ -1,0 +1,94 @@
+{
+  "customer_id": "b5cbb023-c946-5e3b-839d-6a68d2abf65a",
+  "personal": {
+    "full_name": "Stacy Freeman",
+    "dob": "1971-04-04",
+    "age": 54,
+    "gender": "male",
+    "contact": {
+      "email": "nicholas23@example.net",
+      "phone": "(992)622-1969x37923"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "0748 Charles Key Suite 647",
+    "city": "Jamesfurt",
+    "state": "New Mexico",
+    "zip": "14480",
+    "country": "Dominica"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 134000,
+    "credit_score": 462,
+    "accounts": [
+      "GB37TCHU43161172400504"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2025-04-22",
+        "status": "inactive",
+        "balance": 3337.89,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2021-01-04",
+        "status": "inactive",
+        "balance": 3063.26,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university",
+      "bought a house"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "3a606ad5-718e-54a8-ad40-57bd378a9002",
+      "loan_date": [
+        "2025-07-27"
+      ],
+      "amount": 37837.06,
+      "balance": 37837.06,
+      "status": "pending",
+      "interest_rate": 11.72,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "AML",
+        "severity": "high",
+        "message": "High fraud risk detected. Review account activity.",
+        "alert_date": "2024-07-07",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "high"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-03",
+    "devices": [
+      "MacOS",
+      "Android",
+      "Linux"
+    ],
+    "app_sessions": 57,
+    "recent_searches": [
+      "Update personal information"
+    ]
+  }
+}

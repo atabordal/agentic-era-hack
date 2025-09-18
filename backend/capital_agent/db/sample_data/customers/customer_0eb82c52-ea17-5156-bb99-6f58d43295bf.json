@@ -1,0 +1,100 @@
+{
+  "customer_id": "0eb82c52-ea17-5156-bb99-6f58d43295bf",
+  "personal": {
+    "full_name": "Jody Palmer",
+    "dob": "1980-01-09",
+    "age": 45,
+    "gender": "male",
+    "contact": {
+      "email": "ajohnson@example.org",
+      "phone": "001-826-456-7661x82512"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "04786 Morrow Gateway",
+    "city": "Reedview",
+    "state": "Illinois",
+    "zip": "95531",
+    "country": "Serbia"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 90000,
+    "credit_score": 494,
+    "accounts": [
+      "GB53OVZJ06403910651801"
+    ],
+    "products": [
+      {
+        "product_name": "investment fund_ETF",
+        "product_id": "d7006e08-bf87-5952-a6ba-08d9f01e980e",
+        "opened_date": "2024-08-04",
+        "status": "inactive",
+        "balance": 163.58,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_student",
+        "product_id": "0c5d7bc4-57e1-55d3-90d0-78fd148797f8",
+        "opened_date": "2025-07-03",
+        "status": "active",
+        "balance": 44894.93,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_variable-rate",
+        "product_id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+        "opened_date": "2021-03-13",
+        "status": "inactive",
+        "balance": 496.77,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_secured",
+        "product_id": "f53276b9-4bcb-5446-8816-cf8cb3d33de7",
+        "opened_date": "2025-06-17",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "f44dc41c-8658-5ba4-8f85-95e285495da9",
+      "loan_date": [
+        "2020-12-24"
+      ],
+      "amount": 5492.0,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 9.98,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-06",
+    "devices": [
+      "iOS",
+      "Linux",
+      "Android"
+    ],
+    "app_sessions": 32,
+    "recent_searches": [
+      "Transaction history",
+      "Account statement"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "customer_id": "e5243847-b51c-52f7-9f3f-7d6129797048",
+  "personal": {
+    "full_name": "Brian Romero",
+    "dob": "1990-07-26",
+    "age": 35,
+    "gender": "male",
+    "contact": {
+      "email": "joshuafarmer@example.com",
+      "phone": "(802)829-6120x183"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "2545 Nicole Drives Apt. 901",
+    "city": "Scottchester",
+    "state": "New York",
+    "zip": "80071",
+    "country": "Kenya"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 82000,
+    "credit_score": 388,
+    "accounts": [
+      "GB15HDLR51493689980940"
+    ],
+    "products": [
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2022-01-08",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_tax-free",
+        "product_id": "31da2e97-0a8d-500b-9601-a38536fb8e5b",
+        "opened_date": "2024-10-22",
+        "status": "inactive",
+        "balance": 2177.87,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "login",
+        "severity": "medium",
+        "message": "Multiple failed login attempts detected.",
+        "alert_date": "2024-04-26",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-30",
+    "devices": [
+      "Linux",
+      "MacOS"
+    ],
+    "app_sessions": 44,
+    "recent_searches": [
+      "Available insurance"
+    ]
+  }
+}

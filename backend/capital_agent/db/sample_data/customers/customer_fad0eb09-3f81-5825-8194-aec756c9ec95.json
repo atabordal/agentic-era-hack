@@ -1,0 +1,88 @@
+{
+  "customer_id": "fad0eb09-3f81-5825-8194-aec756c9ec95",
+  "personal": {
+    "full_name": "Tricia Williams",
+    "dob": "1993-05-17",
+    "age": 32,
+    "gender": "female",
+    "contact": {
+      "email": "lauren10@example.org",
+      "phone": "4538950240"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "177 Palmer Coves",
+    "city": "Gordonton",
+    "state": "Washington",
+    "zip": "86864",
+    "country": "Mali"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 81000,
+    "credit_score": 429,
+    "accounts": [
+      "GB36HEZS31839335290422"
+    ],
+    "products": [
+      {
+        "product_name": "investment fund_mutual",
+        "product_id": "adcdc245-3f81-56c3-a61b-c2c0a38b3461",
+        "opened_date": "2023-07-18",
+        "status": "active",
+        "balance": 95011.56,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "got married"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "b6857f62-0b56-56f7-8e28-81627fba61da",
+      "loan_date": [
+        "2024-08-08"
+      ],
+      "amount": 47440.09,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 10.79,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "eeaa5373-6ee3-580e-810f-39c1d20b12a1",
+      "loan_date": [
+        "2020-12-20"
+      ],
+      "amount": 38578.01,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 9.48,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-19",
+    "devices": [
+      "iOS",
+      "Android",
+      "MacOS"
+    ],
+    "app_sessions": 14,
+    "recent_searches": [
+      "Loan application"
+    ]
+  }
+}

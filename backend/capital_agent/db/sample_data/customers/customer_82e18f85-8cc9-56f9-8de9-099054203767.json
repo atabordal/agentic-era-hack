@@ -1,0 +1,74 @@
+{
+  "customer_id": "82e18f85-8cc9-56f9-8de9-099054203767",
+  "personal": {
+    "full_name": "Richard Perry",
+    "dob": "1954-06-17",
+    "age": 71,
+    "gender": "male",
+    "contact": {
+      "email": "tinaallen@example.com",
+      "phone": "260.457.6627"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "71870 Robert Shoal Apt. 174",
+    "city": "Cindyfurt",
+    "state": "Tennessee",
+    "zip": "11028",
+    "country": "Timor-Leste"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 118000,
+    "credit_score": 806,
+    "accounts": [
+      "GB36AJXJ99727875588675"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_high-yield",
+        "product_id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+        "opened_date": "2025-01-09",
+        "status": "active",
+        "balance": 98409.67,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_basic",
+        "product_id": "513455c6-952d-5d7b-bf48-4ec7a2cd9a64",
+        "opened_date": "2022-12-24",
+        "status": "inactive",
+        "balance": 2072.21,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "bought a house"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-11",
+    "devices": [
+      "iOS",
+      "Linux",
+      "Android"
+    ],
+    "app_sessions": 29,
+    "recent_searches": [
+      "Update personal information",
+      "Transaction history"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "customer_id": "d3572ff0-ec4c-5642-bc54-5af6112da586",
+  "personal": {
+    "full_name": "Jennifer Banks",
+    "dob": "1959-01-29",
+    "age": 66,
+    "gender": "male",
+    "contact": {
+      "email": "zosborn@example.net",
+      "phone": "451-588-4422x58313"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "58957 Cheryl Corners Apt. 467",
+    "city": "Hammondshire",
+    "state": "California",
+    "zip": "16927",
+    "country": "Ghana"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 57000,
+    "credit_score": 692,
+    "accounts": [
+      "GB43PQMR14473947312172"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_basic",
+        "product_id": "513455c6-952d-5d7b-bf48-4ec7a2cd9a64",
+        "opened_date": "2022-10-30",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_regular",
+        "product_id": "7b79a789-49e0-564d-92c5-9e3418a9d8cc",
+        "opened_date": "2021-09-02",
+        "status": "inactive",
+        "balance": 4663.27,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_hedge",
+        "product_id": "762c1512-4b86-57f2-b5a1-b70abc825582",
+        "opened_date": "2020-12-04",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_universal",
+        "product_id": "bc6ff754-83b4-5f4a-b7f9-ed4809a79ded",
+        "opened_date": "2022-04-16",
+        "status": "inactive",
+        "balance": 4173.62,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "8c69258b-42c1-5b55-9b21-9010fa356e9b",
+      "loan_date": [
+        "2021-05-03"
+      ],
+      "amount": 25903.8,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 13.1,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "34e5dd1e-dd38-5373-9cf9-e84b162334f5",
+      "loan_date": [
+        "2024-07-14"
+      ],
+      "amount": 14536.12,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 5.76,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-08",
+    "devices": [
+      "Windows",
+      "iOS",
+      "Android"
+    ],
+    "app_sessions": 93,
+    "recent_searches": [
+      "Transaction history",
+      "Update personal information",
+      "Available insurance"
+    ]
+  }
+}

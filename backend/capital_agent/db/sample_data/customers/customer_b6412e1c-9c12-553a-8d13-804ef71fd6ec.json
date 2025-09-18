@@ -1,0 +1,84 @@
+{
+  "customer_id": "b6412e1c-9c12-553a-8d13-804ef71fd6ec",
+  "personal": {
+    "full_name": "Robin Trujillo",
+    "dob": "1959-03-08",
+    "age": 66,
+    "gender": "male",
+    "contact": {
+      "email": "johndawson@example.org",
+      "phone": "001-767-929-4667x11684"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "9017 Horn Underpass Suite 363",
+    "city": "Adamsport",
+    "state": "Michigan",
+    "zip": "72238",
+    "country": "Morocco"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 55000,
+    "credit_score": 458,
+    "accounts": [
+      "GB98LRIT82544948126042"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_secured",
+        "product_id": "f53276b9-4bcb-5446-8816-cf8cb3d33de7",
+        "opened_date": "2025-07-22",
+        "status": "active",
+        "balance": 95165.76,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "f046652c-554e-553a-8e7e-4554bafd11cd",
+      "loan_date": [
+        "2025-07-09"
+      ],
+      "amount": 42376.99,
+      "balance": 23600.62,
+      "status": "active",
+      "interest_rate": 8.56,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "transaction",
+        "severity": "low",
+        "message": "Unusual transaction pattern observed.",
+        "alert_date": "2025-01-06",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-09",
+    "devices": [
+      "Linux",
+      "iOS",
+      "Windows"
+    ],
+    "app_sessions": 44,
+    "recent_searches": [
+      "Transaction history",
+      "Available insurance"
+    ]
+  }
+}

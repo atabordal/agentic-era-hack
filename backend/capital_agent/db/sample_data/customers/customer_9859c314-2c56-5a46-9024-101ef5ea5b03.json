@@ -1,0 +1,67 @@
+{
+  "customer_id": "9859c314-2c56-5a46-9024-101ef5ea5b03",
+  "personal": {
+    "full_name": "Rachel Shields",
+    "dob": "1956-01-16",
+    "age": 69,
+    "gender": "male",
+    "contact": {
+      "email": "jacksonjoshua@example.com",
+      "phone": "215.843.7993x7124"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "657 Jordan View Apt. 459",
+    "city": "South Leon",
+    "state": "Montana",
+    "zip": "42331",
+    "country": "French Guiana"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 21000,
+    "credit_score": 809,
+    "accounts": [
+      "GB93JNMY18398262244472"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_fixed-term",
+        "product_id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+        "opened_date": "2020-10-23",
+        "status": "active",
+        "balance": 76967.6,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "changed career",
+      "got married"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-09",
+    "devices": [
+      "Linux",
+      "Android"
+    ],
+    "app_sessions": 65,
+    "recent_searches": [
+      "Bank transfer",
+      "Available insurance",
+      "Update personal information"
+    ]
+  }
+}

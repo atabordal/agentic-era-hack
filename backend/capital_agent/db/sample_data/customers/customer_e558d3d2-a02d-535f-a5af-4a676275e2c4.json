@@ -1,0 +1,107 @@
+{
+  "customer_id": "e558d3d2-a02d-535f-a5af-4a676275e2c4",
+  "personal": {
+    "full_name": "Jordan Chambers",
+    "dob": "1967-09-15",
+    "age": 58,
+    "gender": "male",
+    "contact": {
+      "email": "wendy11@example.org",
+      "phone": "+1-826-375-8692"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "640 Robinson Mills Apt. 515",
+    "city": "Bruceview",
+    "state": "Illinois",
+    "zip": "16512",
+    "country": "Yemen"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 136000,
+    "credit_score": 634,
+    "accounts": [
+      "GB43DVHP09859317461200"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_rewards",
+        "product_id": "109d9a01-ab2d-50d0-a4dd-ea4640e23ecf",
+        "opened_date": "2022-12-08",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_fixed-rate",
+        "product_id": "7976bcca-9b75-54a1-874e-38a050783b82",
+        "opened_date": "2025-09-05",
+        "status": "inactive",
+        "balance": 2959.46,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_high-yield",
+        "product_id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+        "opened_date": "2023-12-12",
+        "status": "active",
+        "balance": 64632.22,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_whole",
+        "product_id": "8c9ba14b-7015-5206-9af2-6c353bfbc034",
+        "opened_date": "2023-11-13",
+        "status": "inactive",
+        "balance": 908.65,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "changed career"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "bfc2f675-6c91-5e7b-afc5-69999b87aeda",
+      "loan_date": [
+        "2021-06-26"
+      ],
+      "amount": 37848.48,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 4.53,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "AML",
+        "severity": "high",
+        "message": "High fraud risk detected. Review account activity.",
+        "alert_date": "2023-09-26",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "high"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-27",
+    "devices": [
+      "MacOS"
+    ],
+    "app_sessions": 3,
+    "recent_searches": [
+      "Loan application"
+    ]
+  }
+}

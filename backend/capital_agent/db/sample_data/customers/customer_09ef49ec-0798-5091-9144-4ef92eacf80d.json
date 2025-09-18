@@ -1,0 +1,109 @@
+{
+  "customer_id": "09ef49ec-0798-5091-9144-4ef92eacf80d",
+  "personal": {
+    "full_name": "Connie Maxwell",
+    "dob": "1970-10-27",
+    "age": 54,
+    "gender": "female",
+    "contact": {
+      "email": "wwebster@example.net",
+      "phone": "299.755.2717x744"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "7700 Decker Club",
+    "city": "New Brookefurt",
+    "state": "New Jersey",
+    "zip": "76565",
+    "country": "Micronesia"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 67000,
+    "credit_score": 496,
+    "accounts": [
+      "GB46QQGY55231243292127"
+    ],
+    "products": [
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2021-05-10",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2025-01-18",
+        "status": "inactive",
+        "balance": 1533.11,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_rewards",
+        "product_id": "109d9a01-ab2d-50d0-a4dd-ea4640e23ecf",
+        "opened_date": "2021-09-04",
+        "status": "active",
+        "balance": 72407.15,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "6a0e96a2-419a-5428-a574-f3be60700a86",
+      "loan_date": [
+        "2024-07-13"
+      ],
+      "amount": 24725.73,
+      "balance": 24725.73,
+      "status": "pending",
+      "interest_rate": 14.73,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "8ac87718-ceb9-5cf2-87e4-3ac8c5ed5c57",
+      "loan_date": [
+        "2025-07-27"
+      ],
+      "amount": 41798.79,
+      "balance": 41798.79,
+      "status": "pending",
+      "interest_rate": 4.18,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "login",
+        "severity": "medium",
+        "message": "Multiple failed login attempts detected.",
+        "alert_date": "2024-07-19",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-26",
+    "devices": [
+      "Windows"
+    ],
+    "app_sessions": 2,
+    "recent_searches": [
+      "Loan application",
+      "Bank transfer"
+    ]
+  }
+}

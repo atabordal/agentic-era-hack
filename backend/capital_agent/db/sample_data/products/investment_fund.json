@@ -1,0 +1,26 @@
+{
+  "investment fund_mutual": {
+    "id": "adcdc245-3f81-56c3-a61b-c2c0a38b3461",
+    "type": "investment fund",
+    "subtype": "mutual",
+    "description": "Fund pooling money from many investors to buy securities."
+  },
+  "investment fund_index": {
+    "id": "4296c92c-bc80-5997-b265-0317770c21ef",
+    "type": "investment fund",
+    "subtype": "index",
+    "description": "Fund tracking a specific market index."
+  },
+  "investment fund_hedge": {
+    "id": "762c1512-4b86-57f2-b5a1-b70abc825582",
+    "type": "investment fund",
+    "subtype": "hedge",
+    "description": "Fund using advanced strategies for high returns."
+  },
+  "investment fund_ETF": {
+    "id": "d7006e08-bf87-5952-a6ba-08d9f01e980e",
+    "type": "investment fund",
+    "subtype": "ETF",
+    "description": "Exchange-traded fund traded like a stock."
+  }
+}

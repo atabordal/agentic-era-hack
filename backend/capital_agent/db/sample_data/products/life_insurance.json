@@ -1,0 +1,26 @@
+{
+  "life insurance_term": {
+    "id": "62af71e8-4386-5b09-a118-1a8b7754193e",
+    "type": "life insurance",
+    "subtype": "term",
+    "description": "Life insurance for a specific period."
+  },
+  "life insurance_whole": {
+    "id": "8c9ba14b-7015-5206-9af2-6c353bfbc034",
+    "type": "life insurance",
+    "subtype": "whole",
+    "description": "Permanent life insurance with fixed premiums."
+  },
+  "life insurance_universal": {
+    "id": "bc6ff754-83b4-5f4a-b7f9-ed4809a79ded",
+    "type": "life insurance",
+    "subtype": "universal",
+    "description": "Flexible life insurance with investment options."
+  },
+  "life insurance_variable": {
+    "id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+    "type": "life insurance",
+    "subtype": "variable",
+    "description": "Life insurance with variable investment components."
+  }
+}

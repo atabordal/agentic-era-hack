@@ -1,0 +1,85 @@
+{
+  "customer_id": "e5f38c1c-b974-5d3a-8804-cb71a26aa634",
+  "personal": {
+    "full_name": "Kathryn Rosario",
+    "dob": "1971-08-03",
+    "age": 54,
+    "gender": "male",
+    "contact": {
+      "email": "erika05@example.org",
+      "phone": "818-464-4925x19254"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "8652 Debbie Manors",
+    "city": "Andrewport",
+    "state": "Idaho",
+    "zip": "28575",
+    "country": "Guam"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 145000,
+    "credit_score": 375,
+    "accounts": [
+      "GB79WCQU20377889255466"
+    ],
+    "products": [
+      {
+        "product_name": "investment fund_mutual",
+        "product_id": "adcdc245-3f81-56c3-a61b-c2c0a38b3461",
+        "opened_date": "2024-07-15",
+        "status": "active",
+        "balance": 57832.36,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_tax-free",
+        "product_id": "31da2e97-0a8d-500b-9601-a38536fb8e5b",
+        "opened_date": "2021-08-02",
+        "status": "inactive",
+        "balance": 2202.34,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_variable-rate",
+        "product_id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+        "opened_date": "2023-08-18",
+        "status": "active",
+        "balance": 25995.36,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "started a new business",
+      "got married"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-26",
+    "devices": [
+      "Windows",
+      "iOS",
+      "MacOS"
+    ],
+    "app_sessions": 16,
+    "recent_searches": [
+      "Transaction history",
+      "Update personal information",
+      "Account statement",
+      "Loan application"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "customer_id": "14a452f7-59e3-5cb6-96f2-0b28a5a961ca",
+  "personal": {
+    "full_name": "April Mitchell",
+    "dob": "1977-05-05",
+    "age": 48,
+    "gender": "male",
+    "contact": {
+      "email": "emilywalker@example.org",
+      "phone": "(500)837-9176"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "3201 Robinson Unions Suite 083",
+    "city": "South Dennismouth",
+    "state": "Texas",
+    "zip": "70117",
+    "country": "Monaco"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 117000,
+    "credit_score": 302,
+    "accounts": [
+      "GB31ZSTU57773872148951"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_regular",
+        "product_id": "7b79a789-49e0-564d-92c5-9e3418a9d8cc",
+        "opened_date": "2024-05-12",
+        "status": "inactive",
+        "balance": 2428.21,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "retired"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "c177b835-5be9-592c-a985-dc35a731d5c6",
+      "loan_date": [
+        "2023-05-28"
+      ],
+      "amount": 14977.21,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 3.17,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-07",
+    "devices": [
+      "Android",
+      "iOS"
+    ],
+    "app_sessions": 75,
+    "recent_searches": [
+      "Update personal information"
+    ]
+  }
+}

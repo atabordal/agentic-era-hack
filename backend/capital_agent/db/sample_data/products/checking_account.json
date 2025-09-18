@@ -1,0 +1,26 @@
+{
+  "checking account_basic": {
+    "id": "513455c6-952d-5d7b-bf48-4ec7a2cd9a64",
+    "type": "checking account",
+    "subtype": "basic",
+    "description": "A simple checking account for everyday banking needs."
+  },
+  "checking account_premium": {
+    "id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+    "type": "checking account",
+    "subtype": "premium",
+    "description": "A premium account with added benefits and lower fees."
+  },
+  "checking account_student": {
+    "id": "0c5d7bc4-57e1-55d3-90d0-78fd148797f8",
+    "type": "checking account",
+    "subtype": "student",
+    "description": "A checking account designed for students with no monthly fees."
+  },
+  "checking account_joint": {
+    "id": "a0640ba8-ff33-5d77-a0d7-1a366be9f9e9",
+    "type": "checking account",
+    "subtype": "joint",
+    "description": "An account shared between two or more individuals."
+  }
+}

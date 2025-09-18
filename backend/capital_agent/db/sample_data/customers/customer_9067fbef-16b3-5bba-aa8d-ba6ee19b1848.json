@@ -1,0 +1,118 @@
+{
+  "customer_id": "9067fbef-16b3-5bba-aa8d-ba6ee19b1848",
+  "personal": {
+    "full_name": "Lauren Cortez",
+    "dob": "1967-06-15",
+    "age": 58,
+    "gender": "male",
+    "contact": {
+      "email": "warrenmary@example.org",
+      "phone": "+1-900-962-3120x38750"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "88600 Nichols Heights",
+    "city": "New Lisachester",
+    "state": "Idaho",
+    "zip": "14527",
+    "country": "Uruguay"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 44000,
+    "credit_score": 620,
+    "accounts": [
+      "GB75HMSH78547772522872"
+    ],
+    "products": [
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2023-03-21",
+        "status": "active",
+        "balance": 79516.51,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_mutual",
+        "product_id": "adcdc245-3f81-56c3-a61b-c2c0a38b3461",
+        "opened_date": "2022-01-01",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_rewards",
+        "product_id": "109d9a01-ab2d-50d0-a4dd-ea4640e23ecf",
+        "opened_date": "2022-05-17",
+        "status": "inactive",
+        "balance": 2257.77,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_regular",
+        "product_id": "7b79a789-49e0-564d-92c5-9e3418a9d8cc",
+        "opened_date": "2023-07-06",
+        "status": "inactive",
+        "balance": 1694.66,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "moved to a new city"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "e298749b-f8e9-5e7c-855c-98d342198d49",
+      "loan_date": [
+        "2025-03-02"
+      ],
+      "amount": 13489.6,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 10.62,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "9c9ca96b-6bda-5c0f-973e-9909d8ae9744",
+      "loan_date": [
+        "2021-12-21"
+      ],
+      "amount": 24239.13,
+      "balance": 20569.2,
+      "status": "active",
+      "interest_rate": 2.31,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "transaction",
+        "severity": "low",
+        "message": "Unusual transaction pattern observed.",
+        "alert_date": "2023-09-28",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-28",
+    "devices": [
+      "Windows"
+    ],
+    "app_sessions": 17,
+    "recent_searches": [
+      "Transaction history"
+    ]
+  }
+}

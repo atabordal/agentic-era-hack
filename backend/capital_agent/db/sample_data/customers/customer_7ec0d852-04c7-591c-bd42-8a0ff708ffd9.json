@@ -1,0 +1,105 @@
+{
+  "customer_id": "7ec0d852-04c7-591c-bd42-8a0ff708ffd9",
+  "personal": {
+    "full_name": "Travis Walker",
+    "dob": "2006-04-05",
+    "age": 19,
+    "gender": "male",
+    "contact": {
+      "email": "ihorton@example.net",
+      "phone": "379.601.0432x8986"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "1036 Brown Villages",
+    "city": "Carlsontown",
+    "state": "South Dakota",
+    "zip": "68052",
+    "country": "Morocco"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 132000,
+    "credit_score": 427,
+    "accounts": [
+      "GB85NBMQ53615305152204"
+    ],
+    "products": [
+      {
+        "product_name": "investment fund_ETF",
+        "product_id": "d7006e08-bf87-5952-a6ba-08d9f01e980e",
+        "opened_date": "2024-07-17",
+        "status": "active",
+        "balance": 54911.68,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_whole",
+        "product_id": "8c9ba14b-7015-5206-9af2-6c353bfbc034",
+        "opened_date": "2023-09-06",
+        "status": "inactive",
+        "balance": 4133.16,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_high-yield",
+        "product_id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+        "opened_date": "2020-12-06",
+        "status": "active",
+        "balance": 17426.36,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "retired"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "247ac18d-8ab3-5f0c-a099-9af91d82811f",
+      "loan_date": [
+        "2021-12-05"
+      ],
+      "amount": 20722.92,
+      "balance": 20722.92,
+      "status": "pending",
+      "interest_rate": 8.01,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "3158ab6c-f9a3-5732-845a-34bbbb69a772",
+      "loan_date": [
+        "2023-03-08"
+      ],
+      "amount": 25195.97,
+      "balance": 16080.9,
+      "status": "active",
+      "interest_rate": 13.45,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-06",
+    "devices": [
+      "Windows",
+      "Linux",
+      "iOS"
+    ],
+    "app_sessions": 12,
+    "recent_searches": [
+      "Update personal information",
+      "Transaction history"
+    ]
+  }
+}

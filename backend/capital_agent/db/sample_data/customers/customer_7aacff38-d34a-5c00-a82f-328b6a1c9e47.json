@@ -1,0 +1,73 @@
+{
+  "customer_id": "7aacff38-d34a-5c00-a82f-328b6a1c9e47",
+  "personal": {
+    "full_name": "Ray Walsh",
+    "dob": "1952-09-15",
+    "age": 73,
+    "gender": "male",
+    "contact": {
+      "email": "parkerrachel@example.org",
+      "phone": "(833)215-8692x322"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "563 Moore Squares",
+    "city": "South Monicafort",
+    "state": "Iowa",
+    "zip": "26659",
+    "country": "Svalbard & Jan Mayen Islands"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 35000,
+    "credit_score": 534,
+    "accounts": [
+      "GB66XORW68011280598262"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_fixed-term",
+        "product_id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+        "opened_date": "2022-12-07",
+        "status": "active",
+        "balance": 59242.56,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2022-01-30",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-02",
+    "devices": [
+      "iOS",
+      "Android"
+    ],
+    "app_sessions": 36,
+    "recent_searches": [
+      "Account statement",
+      "Transaction history",
+      "Update personal information",
+      "Loan application"
+    ]
+  }
+}

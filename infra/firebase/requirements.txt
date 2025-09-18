@@ -1,0 +1,6 @@
+google-cloud-firestore==2.16.0
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
+tqdm==4.66.5
+
+

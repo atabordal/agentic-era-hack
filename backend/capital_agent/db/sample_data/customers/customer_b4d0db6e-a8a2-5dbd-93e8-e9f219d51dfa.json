@@ -1,0 +1,89 @@
+{
+  "customer_id": "b4d0db6e-a8a2-5dbd-93e8-e9f219d51dfa",
+  "personal": {
+    "full_name": "Jennifer Chavez",
+    "dob": "2004-06-19",
+    "age": 21,
+    "gender": "male",
+    "contact": {
+      "email": "john14@example.com",
+      "phone": "421.704.6963"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "27877 Jimenez Course Suite 873",
+    "city": "New Michael",
+    "state": "Arkansas",
+    "zip": "37378",
+    "country": "Lithuania"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 117000,
+    "credit_score": 624,
+    "accounts": [
+      "GB09FONP73592555625881"
+    ],
+    "products": [
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2021-03-20",
+        "status": "inactive",
+        "balance": 3116.3,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university",
+      "changed career"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "5f3fd3ea-cdb4-57e6-a3cb-6e707305be8d",
+      "loan_date": [
+        "2024-09-16"
+      ],
+      "amount": 2759.06,
+      "balance": 858.88,
+      "status": "active",
+      "interest_rate": 10.58,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "e1f89b90-3031-5108-b818-e7eb3c630b69",
+      "loan_date": [
+        "2023-02-19"
+      ],
+      "amount": 15081.57,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 11.45,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-12",
+    "devices": [
+      "iOS",
+      "Linux"
+    ],
+    "app_sessions": 57,
+    "recent_searches": [
+      "Update personal information",
+      "Loan application"
+    ]
+  }
+}

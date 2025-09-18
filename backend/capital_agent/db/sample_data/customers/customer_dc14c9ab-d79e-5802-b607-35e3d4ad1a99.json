@@ -1,0 +1,93 @@
+{
+  "customer_id": "dc14c9ab-d79e-5802-b607-35e3d4ad1a99",
+  "personal": {
+    "full_name": "Allen Rogers",
+    "dob": "1968-04-12",
+    "age": 57,
+    "gender": "male",
+    "contact": {
+      "email": "wmurphy@example.com",
+      "phone": "264-517-0805x310"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "92327 Anne Forge",
+    "city": "Lyonsstad",
+    "state": "Hawaii",
+    "zip": "79916",
+    "country": "New Caledonia"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 74000,
+    "credit_score": 818,
+    "accounts": [
+      "GB04ETRA69901627204653"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_regular",
+        "product_id": "7b79a789-49e0-564d-92c5-9e3418a9d8cc",
+        "opened_date": "2024-02-23",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_secured",
+        "product_id": "f53276b9-4bcb-5446-8816-cf8cb3d33de7",
+        "opened_date": "2022-02-09",
+        "status": "inactive",
+        "balance": 1580.89,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_fixed-rate",
+        "product_id": "7976bcca-9b75-54a1-874e-38a050783b82",
+        "opened_date": "2024-09-06",
+        "status": "active",
+        "balance": 46370.27,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "had a child recently"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "74e06416-77dc-5cac-aac3-ba359ab9a54e",
+      "loan_date": [
+        "2022-02-05"
+      ],
+      "amount": 44162.34,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 6.17,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-01",
+    "devices": [
+      "MacOS"
+    ],
+    "app_sessions": 70,
+    "recent_searches": [
+      "Transaction history",
+      "Update personal information",
+      "Bank transfer"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: adk_agent
+    env_file:
+      - ./backend/.env
+    environment:
+      - PORT=8080
+      # [Local Development] Point to the credentials file mounted via volumes.
+      # In Google Cloud (e.g., Cloud Run), this is handled by assigning a Service Account
+      # to the service, not by mounting a credentials file.
+      - GOOGLE_APPLICATION_CREDENTIALS=/app/gcp-credentials.json
+    ports:
+      - "8080:8080"
+    volumes:
+      # Mount your local GCP service account key into the container.
+      # IMPORTANT: You must have a service account key file (e.g., gcp-credentials.json)
+      # for local development.
+      # in the same directory as this docker-compose.yml file for this to work.
+      # The ':ro' flag makes the file read-only inside the container for better security.
+      - ./gcp-credentials.json:/app/gcp-credentials.json:ro
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: frontend_agent
+    ports:
+      - "8501:8501"
+    environment:
+      # [Local Development] Use the service name for robust container-to-container communication.
+      # In Google Cloud (e.g., Cloud Run), this URL will be replaced by the deployed backend's URL.
+      - API_BASE_URL=http://backend:8080
+      - APP_NAME=capital_agent
+    depends_on:
+      - backend

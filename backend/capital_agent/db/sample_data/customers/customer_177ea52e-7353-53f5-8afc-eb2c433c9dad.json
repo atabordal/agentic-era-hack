@@ -1,0 +1,88 @@
+{
+  "customer_id": "177ea52e-7353-53f5-8afc-eb2c433c9dad",
+  "personal": {
+    "full_name": "Kristin Anderson",
+    "dob": "1977-10-16",
+    "age": 47,
+    "gender": "male",
+    "contact": {
+      "email": "vclark@example.com",
+      "phone": "5337173936"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "7854 Ward Parks Suite 175",
+    "city": "West Lawrence",
+    "state": "Arizona",
+    "zip": "74232",
+    "country": "Tonga"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 129000,
+    "credit_score": 410,
+    "accounts": [
+      "GB29UCOL18304699013983"
+    ],
+    "products": [
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2022-10-09",
+        "status": "inactive",
+        "balance": 2566.19,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_basic",
+        "product_id": "513455c6-952d-5d7b-bf48-4ec7a2cd9a64",
+        "opened_date": "2022-11-16",
+        "status": "inactive",
+        "balance": 2519.19,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_mutual",
+        "product_id": "adcdc245-3f81-56c3-a61b-c2c0a38b3461",
+        "opened_date": "2022-06-08",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_fixed-term",
+        "product_id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+        "opened_date": "2023-07-08",
+        "status": "inactive",
+        "balance": 3216.7,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-24",
+    "devices": [
+      "Windows"
+    ],
+    "app_sessions": 78,
+    "recent_searches": [
+      "Bank transfer",
+      "Account statement"
+    ]
+  }
+}

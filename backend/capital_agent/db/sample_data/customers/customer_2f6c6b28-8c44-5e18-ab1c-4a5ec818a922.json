@@ -1,0 +1,74 @@
+{
+  "customer_id": "2f6c6b28-8c44-5e18-ab1c-4a5ec818a922",
+  "personal": {
+    "full_name": "Stacey Smith",
+    "dob": "1991-07-21",
+    "age": 34,
+    "gender": "male",
+    "contact": {
+      "email": "barbara53@example.com",
+      "phone": "(483)864-4089"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "56856 Hernandez Lane Apt. 873",
+    "city": "West Meredith",
+    "state": "Georgia",
+    "zip": "61190",
+    "country": "United States Virgin Islands"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 64000,
+    "credit_score": 412,
+    "accounts": [
+      "GB25DTBO90306738302843"
+    ],
+    "products": [
+      {
+        "product_name": "life insurance_whole",
+        "product_id": "8c9ba14b-7015-5206-9af2-6c353bfbc034",
+        "opened_date": "2022-06-17",
+        "status": "inactive",
+        "balance": 3871.84,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_high-yield",
+        "product_id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+        "opened_date": "2021-04-12",
+        "status": "inactive",
+        "balance": 4292.03,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "started a new business",
+      "got married"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-13",
+    "devices": [
+      "Android",
+      "Windows"
+    ],
+    "app_sessions": 3,
+    "recent_searches": [
+      "Loan application",
+      "Bank transfer"
+    ]
+  }
+}

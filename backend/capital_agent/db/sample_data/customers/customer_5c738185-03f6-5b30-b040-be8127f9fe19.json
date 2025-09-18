@@ -1,0 +1,61 @@
+{
+  "customer_id": "5c738185-03f6-5b30-b040-be8127f9fe19",
+  "personal": {
+    "full_name": "Patrick Sanchez",
+    "dob": "1993-03-22",
+    "age": 32,
+    "gender": "male",
+    "contact": {
+      "email": "lrobinson@example.com",
+      "phone": "3268542351"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "5940 Herrera Lane",
+    "city": "New Kellystad",
+    "state": "Oregon",
+    "zip": "25704",
+    "country": "Romania"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 128000,
+    "credit_score": 332,
+    "accounts": [
+      "GB90XDVX81960013389083"
+    ],
+    "products": [
+      {
+        "product_name": "investment fund_hedge",
+        "product_id": "762c1512-4b86-57f2-b5a1-b70abc825582",
+        "opened_date": "2021-11-22",
+        "status": "active",
+        "balance": 23097.86,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-19",
+    "devices": [
+      "Android"
+    ],
+    "app_sessions": 65,
+    "recent_searches": [
+      "Transaction history"
+    ]
+  }
+}

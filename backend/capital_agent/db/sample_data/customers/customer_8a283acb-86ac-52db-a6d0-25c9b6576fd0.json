@@ -1,0 +1,81 @@
+{
+  "customer_id": "8a283acb-86ac-52db-a6d0-25c9b6576fd0",
+  "personal": {
+    "full_name": "Michael Henry",
+    "dob": "2007-05-14",
+    "age": 18,
+    "gender": "male",
+    "contact": {
+      "email": "sgarcia@example.org",
+      "phone": "+1-883-767-3657x6615"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "2711 Christopher Court Suite 280",
+    "city": "Elizabethchester",
+    "state": "Minnesota",
+    "zip": "87708",
+    "country": "Wallis and Futuna"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 108000,
+    "credit_score": 845,
+    "accounts": [
+      "GB59CKTE12499856984789"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2024-06-24",
+        "status": "active",
+        "balance": 70022.11,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_universal",
+        "product_id": "bc6ff754-83b4-5f4a-b7f9-ed4809a79ded",
+        "opened_date": "2021-05-01",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "moved to a new city"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "login",
+        "severity": "medium",
+        "message": "Multiple failed login attempts detected.",
+        "alert_date": "2024-09-22",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-19",
+    "devices": [
+      "Windows",
+      "iOS",
+      "Android"
+    ],
+    "app_sessions": 63,
+    "recent_searches": [
+      "Available insurance"
+    ]
+  }
+}

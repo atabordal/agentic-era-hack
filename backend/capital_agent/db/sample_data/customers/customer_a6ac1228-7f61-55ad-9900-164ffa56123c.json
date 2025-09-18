@@ -1,0 +1,103 @@
+{
+  "customer_id": "a6ac1228-7f61-55ad-9900-164ffa56123c",
+  "personal": {
+    "full_name": "Brenda Hinton",
+    "dob": "1975-10-30",
+    "age": 49,
+    "gender": "female",
+    "contact": {
+      "email": "llopez@example.net",
+      "phone": "(719)343-1142x6265"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "47541 Christopher Meadows",
+    "city": "Hawkinshaven",
+    "state": "Nebraska",
+    "zip": "14039",
+    "country": "Anguilla"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 133000,
+    "credit_score": 734,
+    "accounts": [
+      "GB76DNHC59996504773586"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2021-05-16",
+        "status": "inactive",
+        "balance": 2099.16,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_fixed-term",
+        "product_id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+        "opened_date": "2024-12-18",
+        "status": "active",
+        "balance": 37635.26,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_hedge",
+        "product_id": "762c1512-4b86-57f2-b5a1-b70abc825582",
+        "opened_date": "2023-08-25",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_fixed-rate",
+        "product_id": "7976bcca-9b75-54a1-874e-38a050783b82",
+        "opened_date": "2021-02-28",
+        "status": "active",
+        "balance": 16402.41,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "4ffedf9f-ada4-5ffb-bb82-cef26a53e603",
+      "loan_date": [
+        "2023-09-19"
+      ],
+      "amount": 14385.18,
+      "balance": 5907.35,
+      "status": "active",
+      "interest_rate": 2.55,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-12",
+    "devices": [
+      "Linux",
+      "MacOS",
+      "Windows"
+    ],
+    "app_sessions": 86,
+    "recent_searches": [
+      "Bank transfer",
+      "Account statement",
+      "Available insurance"
+    ]
+  }
+}

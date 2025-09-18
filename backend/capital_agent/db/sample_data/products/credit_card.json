@@ -1,0 +1,26 @@
+{
+  "credit card_standard": {
+    "id": "e4a20862-6afe-57f3-aeb0-23f9b4126014",
+    "type": "credit card",
+    "subtype": "standard",
+    "description": "Basic credit card with standard interest rates."
+  },
+  "credit card_rewards": {
+    "id": "109d9a01-ab2d-50d0-a4dd-ea4640e23ecf",
+    "type": "credit card",
+    "subtype": "rewards",
+    "description": "Credit card offering rewards for purchases."
+  },
+  "credit card_secured": {
+    "id": "f53276b9-4bcb-5446-8816-cf8cb3d33de7",
+    "type": "credit card",
+    "subtype": "secured",
+    "description": "Credit card backed by a cash deposit."
+  },
+  "credit card_business": {
+    "id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+    "type": "credit card",
+    "subtype": "business",
+    "description": "Credit card tailored for business expenses."
+  }
+}

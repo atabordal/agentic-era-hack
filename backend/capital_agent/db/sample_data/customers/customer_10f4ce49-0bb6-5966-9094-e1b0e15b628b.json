@@ -1,0 +1,79 @@
+{
+  "customer_id": "10f4ce49-0bb6-5966-9094-e1b0e15b628b",
+  "personal": {
+    "full_name": "Eric Byrd",
+    "dob": "1989-02-01",
+    "age": 36,
+    "gender": "male",
+    "contact": {
+      "email": "atkinsonlynn@example.org",
+      "phone": "(657)726-2849x87769"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "47379 Rogers Park",
+    "city": "Hunterborough",
+    "state": "Minnesota",
+    "zip": "34363",
+    "country": "Guam"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 87000,
+    "credit_score": 817,
+    "accounts": [
+      "GB98WGCS31491905865185"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_standard",
+        "product_id": "e4a20862-6afe-57f3-aeb0-23f9b4126014",
+        "opened_date": "2023-11-25",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2024-01-30",
+        "status": "inactive",
+        "balance": 1408.78,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "retired"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "AML",
+        "severity": "high",
+        "message": "High fraud risk detected. Review account activity.",
+        "alert_date": "2023-12-08",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "high"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-14",
+    "devices": [
+      "MacOS"
+    ],
+    "app_sessions": 36,
+    "recent_searches": [
+      "Bank transfer"
+    ]
+  }
+}

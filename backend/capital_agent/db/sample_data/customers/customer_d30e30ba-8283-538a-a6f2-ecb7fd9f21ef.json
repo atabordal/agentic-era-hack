@@ -1,0 +1,87 @@
+{
+  "customer_id": "d30e30ba-8283-538a-a6f2-ecb7fd9f21ef",
+  "personal": {
+    "full_name": "Matthew Morales DDS",
+    "dob": "1996-11-29",
+    "age": 28,
+    "gender": "male",
+    "contact": {
+      "email": "harrisandrea@example.com",
+      "phone": "371.509.3248x086"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "1274 Perry Orchard",
+    "city": "Sanchezside",
+    "state": "Georgia",
+    "zip": "50778",
+    "country": "Comoros"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 130000,
+    "credit_score": 629,
+    "accounts": [
+      "GB02CKIK16808760385977"
+    ],
+    "products": [
+      {
+        "product_name": "mortgage_variable-rate",
+        "product_id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+        "opened_date": "2021-01-07",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_hedge",
+        "product_id": "762c1512-4b86-57f2-b5a1-b70abc825582",
+        "opened_date": "2024-07-29",
+        "status": "inactive",
+        "balance": 2739.69,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "9114ac6c-44e9-5072-98c8-2acbff593399",
+      "loan_date": [
+        "2025-01-11"
+      ],
+      "amount": 34105.73,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 12.11,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-23",
+    "devices": [
+      "Android",
+      "iOS",
+      "Linux"
+    ],
+    "app_sessions": 66,
+    "recent_searches": [
+      "Bank transfer",
+      "Account statement",
+      "Loan application"
+    ]
+  }
+}

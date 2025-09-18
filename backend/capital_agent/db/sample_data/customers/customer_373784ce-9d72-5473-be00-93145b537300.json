@@ -1,0 +1,112 @@
+{
+  "customer_id": "373784ce-9d72-5473-be00-93145b537300",
+  "personal": {
+    "full_name": "Elizabeth Spence DDS",
+    "dob": "1969-11-03",
+    "age": 55,
+    "gender": "male",
+    "contact": {
+      "email": "xjohnson@example.net",
+      "phone": "(714)656-2328"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "7451 Mccarty Divide",
+    "city": "Port Erica",
+    "state": "Utah",
+    "zip": "52590",
+    "country": "Tanzania"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 35000,
+    "credit_score": 511,
+    "accounts": [
+      "GB65VYXB97439533942104"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_rewards",
+        "product_id": "109d9a01-ab2d-50d0-a4dd-ea4640e23ecf",
+        "opened_date": "2023-01-15",
+        "status": "active",
+        "balance": 23894.89,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_index",
+        "product_id": "4296c92c-bc80-5997-b265-0317770c21ef",
+        "opened_date": "2020-10-10",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2025-07-09",
+        "status": "active",
+        "balance": 42071.92,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "changed career"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "acacea34-0cfb-5b84-8fde-07ecec64c39b",
+      "loan_date": [
+        "2023-10-26"
+      ],
+      "amount": 47357.04,
+      "balance": 41250.77,
+      "status": "active",
+      "interest_rate": 11.72,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "3ea68218-1989-5a2a-8c32-253ffc887307",
+      "loan_date": [
+        "2021-06-22"
+      ],
+      "amount": 19638.67,
+      "balance": 18626.64,
+      "status": "active",
+      "interest_rate": 5.18,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "KYC",
+        "severity": "medium",
+        "message": "Customer identity verification pending.",
+        "alert_date": "2024-12-05",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-05",
+    "devices": [
+      "MacOS",
+      "Android"
+    ],
+    "app_sessions": 63,
+    "recent_searches": [
+      "Loan application",
+      "Available insurance"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "customer_id": "c7181dde-a7cf-5211-9b83-ae3665858a01",
+  "personal": {
+    "full_name": "Christina Moran",
+    "dob": "1971-03-28",
+    "age": 54,
+    "gender": "female",
+    "contact": {
+      "email": "sarahibarra@example.org",
+      "phone": "(442)678-4980x841"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "82449 Jennifer Ford",
+    "city": "Williamview",
+    "state": "Arkansas",
+    "zip": "12598",
+    "country": "North Macedonia"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 141000,
+    "credit_score": 469,
+    "accounts": [
+      "GB64IMEV47510799118384"
+    ],
+    "products": [
+      {
+        "product_name": "investment fund_ETF",
+        "product_id": "d7006e08-bf87-5952-a6ba-08d9f01e980e",
+        "opened_date": "2022-09-26",
+        "status": "active",
+        "balance": 97820.46,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "changed career"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-30",
+    "devices": [
+      "Android",
+      "Windows",
+      "Linux"
+    ],
+    "app_sessions": 86,
+    "recent_searches": [
+      "Available insurance",
+      "Transaction history",
+      "Update personal information"
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "customer_id": "66d5fabd-efcb-5146-9a1b-695b1c9365e0",
+  "personal": {
+    "full_name": "Kathy Rivas",
+    "dob": "2005-03-03",
+    "age": 20,
+    "gender": "male",
+    "contact": {
+      "email": "patricia12@example.org",
+      "phone": "962.831.6658"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "66909 Woods Knoll",
+    "city": "Karenchester",
+    "state": "Ohio",
+    "zip": "98479",
+    "country": "Saint Pierre and Miquelon"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 40000,
+    "credit_score": 490,
+    "accounts": [
+      "GB59OFXP74348734714345"
+    ],
+    "products": [
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2025-05-14",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "5241db14-3f0a-5c40-9158-1d971364f767",
+      "loan_date": [
+        "2022-08-01"
+      ],
+      "amount": 4330.08,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 6.65,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "b961141c-e0bc-5aad-932e-96b8b2a3bad9",
+      "loan_date": [
+        "2024-11-09"
+      ],
+      "amount": 47138.21,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 9.1,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "AML",
+        "severity": "high",
+        "message": "High fraud risk detected. Review account activity.",
+        "alert_date": "2025-01-03",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "high"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-27",
+    "devices": [
+      "Linux"
+    ],
+    "app_sessions": 11,
+    "recent_searches": [
+      "Update personal information",
+      "Transaction history",
+      "Loan application",
+      "Account statement"
+    ]
+  }
+}

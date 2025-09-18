@@ -1,0 +1,97 @@
+{
+  "customer_id": "51bb43a8-e7ee-5968-bf2e-2950ff82b7a3",
+  "personal": {
+    "full_name": "Haley Rodriguez",
+    "dob": "2001-01-30",
+    "age": 24,
+    "gender": "male",
+    "contact": {
+      "email": "opatel@example.net",
+      "phone": "+1-751-860-6071"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "641 Smith Islands Apt. 975",
+    "city": "South Meganbury",
+    "state": "Nevada",
+    "zip": "77685",
+    "country": "Iran"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 141000,
+    "credit_score": 802,
+    "accounts": [
+      "GB78HMTB03432445107622"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_fixed-term",
+        "product_id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+        "opened_date": "2024-11-04",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_secured",
+        "product_id": "f53276b9-4bcb-5446-8816-cf8cb3d33de7",
+        "opened_date": "2025-03-10",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_term",
+        "product_id": "62af71e8-4386-5b09-a118-1a8b7754193e",
+        "opened_date": "2023-05-01",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_index",
+        "product_id": "4296c92c-bc80-5997-b265-0317770c21ef",
+        "opened_date": "2021-02-03",
+        "status": "active",
+        "balance": 24894.25,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "started a new business"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "KYC",
+        "severity": "medium",
+        "message": "Customer identity verification pending.",
+        "alert_date": "2024-03-01",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-20",
+    "devices": [
+      "Android",
+      "MacOS"
+    ],
+    "app_sessions": 89,
+    "recent_searches": [
+      "Loan application",
+      "Transaction history"
+    ]
+  }
+}

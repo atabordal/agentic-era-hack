@@ -1,0 +1,99 @@
+{
+  "customer_id": "29d5dc25-3874-5c52-b661-1efd0e76b123",
+  "personal": {
+    "full_name": "Kellie Lee",
+    "dob": "1968-07-04",
+    "age": 57,
+    "gender": "female",
+    "contact": {
+      "email": "ronald85@example.com",
+      "phone": "001-574-544-3135x182"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "9894 Marissa Hill Apt. 524",
+    "city": "Lake Amandaview",
+    "state": "Arizona",
+    "zip": "07647",
+    "country": "Micronesia"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 98000,
+    "credit_score": 673,
+    "accounts": [
+      "GB96RYHW77701436349578"
+    ],
+    "products": [
+      {
+        "product_name": "savings account_high-yield",
+        "product_id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+        "opened_date": "2022-10-04",
+        "status": "active",
+        "balance": 8449.14,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_variable-rate",
+        "product_id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+        "opened_date": "2024-02-29",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_term",
+        "product_id": "62af71e8-4386-5b09-a118-1a8b7754193e",
+        "opened_date": "2024-11-10",
+        "status": "inactive",
+        "balance": 2912.55,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [
+    {
+      "loan_application_id": "7acacc2b-8a28-5ae9-bfad-f54fc99d4826",
+      "loan_date": [
+        "2021-10-12"
+      ],
+      "amount": 11293.75,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 10.34,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "KYC",
+        "severity": "medium",
+        "message": "Customer identity verification pending.",
+        "alert_date": "2025-03-13",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-09",
+    "devices": [
+      "Linux",
+      "MacOS"
+    ],
+    "app_sessions": 80,
+    "recent_searches": [
+      "Account statement",
+      "Update personal information"
+    ]
+  }
+}

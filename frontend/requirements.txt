@@ -1,0 +1,6 @@
+requests
+streamlit-audiorec
+beautifulsoup4
+streamlit
+streamlit_extras
+gTTS

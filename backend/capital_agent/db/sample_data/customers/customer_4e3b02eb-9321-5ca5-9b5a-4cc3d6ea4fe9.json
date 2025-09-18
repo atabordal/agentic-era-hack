@@ -1,0 +1,97 @@
+{
+  "customer_id": "4e3b02eb-9321-5ca5-9b5a-4cc3d6ea4fe9",
+  "personal": {
+    "full_name": "Christina Vargas",
+    "dob": "1999-11-20",
+    "age": 25,
+    "gender": "female",
+    "contact": {
+      "email": "candice96@example.net",
+      "phone": "355-479-2499"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "34125 William Manor Apt. 966",
+    "city": "South Cynthia",
+    "state": "Vermont",
+    "zip": "85076",
+    "country": "Venezuela"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "it",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 118000,
+    "credit_score": 773,
+    "accounts": [
+      "GB05AWGG41918255371478"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_student",
+        "product_id": "0c5d7bc4-57e1-55d3-90d0-78fd148797f8",
+        "opened_date": "2024-01-06",
+        "status": "inactive",
+        "balance": 383.66,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "started a new business",
+      "bought a house"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "f4aeea1f-f0fe-5372-a176-db0c693a90f4",
+      "loan_date": [
+        "2025-06-05"
+      ],
+      "amount": 32940.04,
+      "balance": 32940.04,
+      "status": "pending",
+      "interest_rate": 9.47,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "d653a155-6781-5680-bdaa-0f0373deb8cf",
+      "loan_date": [
+        "2022-02-15"
+      ],
+      "amount": 25567.0,
+      "balance": 12923.37,
+      "status": "active",
+      "interest_rate": 12.35,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "login",
+        "severity": "medium",
+        "message": "Multiple failed login attempts detected.",
+        "alert_date": "2023-10-08",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-09",
+    "devices": [
+      "iOS",
+      "Android"
+    ],
+    "app_sessions": 6,
+    "recent_searches": [
+      "Update personal information",
+      "Available insurance"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "customer_id": "eec14321-5852-5a58-ba4d-8adcbc80fce4",
+  "personal": {
+    "full_name": "Bethany Calderon",
+    "dob": "1995-12-28",
+    "age": 29,
+    "gender": "male",
+    "contact": {
+      "email": "david49@example.net",
+      "phone": "782-299-2299"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "09439 Montgomery Burgs",
+    "city": "Smallside",
+    "state": "Maine",
+    "zip": "84637",
+    "country": "Zimbabwe"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "fr",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 141000,
+    "credit_score": 690,
+    "accounts": [
+      "GB61NQBD82422535841438"
+    ],
+    "products": [
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2025-05-24",
+        "status": "inactive",
+        "balance": 4664.26,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_variable-rate",
+        "product_id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+        "opened_date": "2025-09-15",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_rewards",
+        "product_id": "109d9a01-ab2d-50d0-a4dd-ea4640e23ecf",
+        "opened_date": "2022-04-03",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_tax-free",
+        "product_id": "31da2e97-0a8d-500b-9601-a38536fb8e5b",
+        "opened_date": "2021-10-20",
+        "status": "active",
+        "balance": 85745.28,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "had a child recently"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "2fea5e46-5c45-5cda-97fd-006806d9e5f5",
+      "loan_date": [
+        "2024-10-24"
+      ],
+      "amount": 48276.4,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 8.03,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-28",
+    "devices": [
+      "Windows",
+      "iOS",
+      "Android"
+    ],
+    "app_sessions": 13,
+    "recent_searches": [
+      "Bank transfer",
+      "Account statement",
+      "Available insurance",
+      "Loan application"
+    ]
+  }
+}

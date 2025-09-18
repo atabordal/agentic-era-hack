@@ -1,0 +1,93 @@
+{
+  "customer_id": "49d5319a-57ed-5205-b61c-5e0adcd708d5",
+  "personal": {
+    "full_name": "Kelly Carpenter",
+    "dob": "1964-10-24",
+    "age": 60,
+    "gender": "male",
+    "contact": {
+      "email": "stanley38@example.com",
+      "phone": "(371)477-5140x105"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "282 Castro Mountain",
+    "city": "Port Richard",
+    "state": "Idaho",
+    "zip": "24931",
+    "country": "Northern Mariana Islands"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 134000,
+    "credit_score": 630,
+    "accounts": [
+      "GB86LMOY98250714611254"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_standard",
+        "product_id": "e4a20862-6afe-57f3-aeb0-23f9b4126014",
+        "opened_date": "2025-08-07",
+        "status": "active",
+        "balance": 26340.85,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_regular",
+        "product_id": "7b79a789-49e0-564d-92c5-9e3418a9d8cc",
+        "opened_date": "2022-08-02",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_whole",
+        "product_id": "8c9ba14b-7015-5206-9af2-6c353bfbc034",
+        "opened_date": "2024-06-30",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "moved to a new city",
+      "got married"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "f4f62f63-4fc9-5a6e-9c7b-8bf1da243367",
+      "loan_date": [
+        "2024-05-19"
+      ],
+      "amount": 4346.03,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 9.84,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-05",
+    "devices": [
+      "Linux",
+      "iOS"
+    ],
+    "app_sessions": 46,
+    "recent_searches": [
+      "Loan application"
+    ]
+  }
+}

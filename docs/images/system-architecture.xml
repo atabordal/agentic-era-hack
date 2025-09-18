@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="System Architecture" id="_fXvxMiIL_u8YQ6958iI">
+    <mxGraphModel dx="1025" dy="544" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-1" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;User" style="shape=actor;whiteSpace=wrap;html=1;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="260" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-2" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="180" y="255" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-3" value="Streamlit UI&lt;br&gt;(app.py)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-2">
+          <mxGeometry x="20" y="31.5" width="160" height="48.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-22" value="Frontend" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-2">
+          <mxGeometry x="70" y="10.73" width="60" height="20.769230769230766" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-4" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="425" y="100" width="360" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-5" value="FastAPI Server&lt;br&gt;(main.py)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-4">
+          <mxGeometry x="20" y="40" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-6" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-4">
+          <mxGeometry x="20" y="120" width="335" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-7" value="Root Agent" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6">
+          <mxGeometry x="100" y="57.5" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-10" value="Specialized Agents&lt;br&gt;(Credit, Risk, Product, etc.)" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6">
+          <mxGeometry x="20" y="180" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-24" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ADK Multi-Agent System&lt;/span&gt;&lt;/div&gt;(agent.py)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6">
+          <mxGeometry x="80" y="20" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-30" value="Chat Agent" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6">
+          <mxGeometry x="18" y="127.5" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-31" value="Support Agent" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6">
+          <mxGeometry x="224" y="127.5" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-25" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;rotation=90;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6">
+          <mxGeometry x="152.5" y="-25" width="20" height="285" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-41" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6" source="Y9Zbkn5jmHvVXcf4uPbW-36" target="Y9Zbkn5jmHvVXcf4uPbW-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-36" value="Task-Specific Agent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#1D293B);strokeColor=light-dark(#000000,#5C79A3);" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-6">
+          <mxGeometry x="100" y="127.5" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-21" value="Backend" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="Y9Zbkn5jmHvVXcf4uPbW-4">
+          <mxGeometry x="150" y="10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-14" value="Firestore Database" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="425" y="550" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-15" value="Google Generative AI&lt;br&gt;(Gemini)" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="625" y="550" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Y9Zbkn5jmHvVXcf4uPbW-1" target="Y9Zbkn5jmHvVXcf4uPbW-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;align=center;verticalAlign=middle;" edge="1" parent="1" source="Y9Zbkn5jmHvVXcf4uPbW-2" target="Y9Zbkn5jmHvVXcf4uPbW-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-18" value="DB Client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;align=center;verticalAlign=middle;" edge="1" parent="1" source="Y9Zbkn5jmHvVXcf4uPbW-4" target="Y9Zbkn5jmHvVXcf4uPbW-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="500" as="sourcePoint" />
+            <mxPoint x="530" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-19" value="API Calls" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;align=center;verticalAlign=middle;" edge="1" parent="1" source="Y9Zbkn5jmHvVXcf4uPbW-4" target="Y9Zbkn5jmHvVXcf4uPbW-15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="500" as="sourcePoint" />
+            <mxPoint x="730" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y9Zbkn5jmHvVXcf4uPbW-32" value="HTTP API Calls" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="385" y="315" width="40" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

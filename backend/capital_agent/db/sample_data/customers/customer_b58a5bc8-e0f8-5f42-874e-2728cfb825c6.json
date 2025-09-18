@@ -1,0 +1,88 @@
+{
+  "customer_id": "b58a5bc8-e0f8-5f42-874e-2728cfb825c6",
+  "personal": {
+    "full_name": "Jessica Ross",
+    "dob": "1958-03-06",
+    "age": 67,
+    "gender": "female",
+    "contact": {
+      "email": "donna47@example.net",
+      "phone": "001-362-875-7059x640"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "202 Johnson Cliff Apt. 556",
+    "city": "New Ericmouth",
+    "state": "Mississippi",
+    "zip": "49261",
+    "country": "Kenya"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 53000,
+    "credit_score": 594,
+    "accounts": [
+      "GB87FPWP58416169284511"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_joint",
+        "product_id": "a0640ba8-ff33-5d77-a0d7-1a366be9f9e9",
+        "opened_date": "2024-06-12",
+        "status": "inactive",
+        "balance": 271.02,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2023-12-30",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_ETF",
+        "product_id": "d7006e08-bf87-5952-a6ba-08d9f01e980e",
+        "opened_date": "2023-08-04",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "transaction",
+        "severity": "low",
+        "message": "Unusual transaction pattern observed.",
+        "alert_date": "2024-04-15",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-13",
+    "devices": [
+      "Linux"
+    ],
+    "app_sessions": 31,
+    "recent_searches": [
+      "Loan application",
+      "Transaction history"
+    ]
+  }
+}

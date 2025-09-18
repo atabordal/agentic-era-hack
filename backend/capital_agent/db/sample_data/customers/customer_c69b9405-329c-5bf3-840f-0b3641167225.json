@@ -1,0 +1,99 @@
+{
+  "customer_id": "c69b9405-329c-5bf3-840f-0b3641167225",
+  "personal": {
+    "full_name": "James Velasquez",
+    "dob": "2002-12-03",
+    "age": 22,
+    "gender": "male",
+    "contact": {
+      "email": "emccormick@example.com",
+      "phone": "+1-379-368-8680x589"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "529 Anna Rue",
+    "city": "Rasmussenmouth",
+    "state": "Nevada",
+    "zip": "14387",
+    "country": "Algeria"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 82000,
+    "credit_score": 746,
+    "accounts": [
+      "GB45GSRF80737416724342"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_joint",
+        "product_id": "a0640ba8-ff33-5d77-a0d7-1a366be9f9e9",
+        "opened_date": "2024-01-18",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2023-10-24",
+        "status": "inactive",
+        "balance": 575.87,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_fixed-rate",
+        "product_id": "7976bcca-9b75-54a1-874e-38a050783b82",
+        "opened_date": "2021-09-03",
+        "status": "inactive",
+        "balance": 859.37,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2025-07-02",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "changed career",
+      "retired"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "AML",
+        "severity": "high",
+        "message": "High fraud risk detected. Review account activity.",
+        "alert_date": "2024-12-06",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "high"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-29",
+    "devices": [
+      "Windows",
+      "Linux"
+    ],
+    "app_sessions": 29,
+    "recent_searches": [
+      "Account statement",
+      "Bank transfer",
+      "Transaction history"
+    ]
+  }
+}

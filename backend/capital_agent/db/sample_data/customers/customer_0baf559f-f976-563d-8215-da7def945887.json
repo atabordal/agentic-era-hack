@@ -1,0 +1,107 @@
+{
+  "customer_id": "0baf559f-f976-563d-8215-da7def945887",
+  "personal": {
+    "full_name": "Crystal Johnson",
+    "dob": "2005-07-18",
+    "age": 20,
+    "gender": "male",
+    "contact": {
+      "email": "jessica56@example.net",
+      "phone": "316.793.4060x88356"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "148 Estrada Islands Suite 482",
+    "city": "South Elizabeth",
+    "state": "Missouri",
+    "zip": "89278",
+    "country": "San Marino"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 68000,
+    "credit_score": 849,
+    "accounts": [
+      "GB14CYIL86850142940196"
+    ],
+    "products": [
+      {
+        "product_name": "mortgage_FHA",
+        "product_id": "0ad752e6-6229-5c35-95cd-d7ebaab96059",
+        "opened_date": "2022-05-08",
+        "status": "inactive",
+        "balance": 2117.89,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_tax-free",
+        "product_id": "31da2e97-0a8d-500b-9601-a38536fb8e5b",
+        "opened_date": "2024-02-04",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_basic",
+        "product_id": "513455c6-952d-5d7b-bf48-4ec7a2cd9a64",
+        "opened_date": "2023-07-01",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_mutual",
+        "product_id": "adcdc245-3f81-56c3-a61b-c2c0a38b3461",
+        "opened_date": "2023-01-28",
+        "status": "active",
+        "balance": 40859.51,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "had a child recently"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "7cf7d646-f4f5-53e4-8b09-2f9c427022f7",
+      "loan_date": [
+        "2025-07-19"
+      ],
+      "amount": 9990.91,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 4.5,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "KYC",
+        "severity": "medium",
+        "message": "Customer identity verification pending.",
+        "alert_date": "2024-05-10",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-31",
+    "devices": [
+      "MacOS"
+    ],
+    "app_sessions": 71,
+    "recent_searches": [
+      "Bank transfer"
+    ]
+  }
+}

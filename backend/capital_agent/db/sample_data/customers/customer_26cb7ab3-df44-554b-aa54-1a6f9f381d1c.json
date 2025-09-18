@@ -1,0 +1,98 @@
+{
+  "customer_id": "26cb7ab3-df44-554b-aa54-1a6f9f381d1c",
+  "personal": {
+    "full_name": "Edward French",
+    "dob": "1959-01-26",
+    "age": 66,
+    "gender": "male",
+    "contact": {
+      "email": "karen73@example.net",
+      "phone": "847.835.9774"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "92407 Spencer Cove",
+    "city": "West Christopherburgh",
+    "state": "Louisiana",
+    "zip": "59394",
+    "country": "United Kingdom"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "en",
+    "app_usage_frequency": "high"
+  },
+  "financials": {
+    "income": 124000,
+    "credit_score": 761,
+    "accounts": [
+      "GB59VKYT29622292706537"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_standard",
+        "product_id": "e4a20862-6afe-57f3-aeb0-23f9b4126014",
+        "opened_date": "2025-01-09",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "life insurance_term",
+        "product_id": "62af71e8-4386-5b09-a118-1a8b7754193e",
+        "opened_date": "2025-04-19",
+        "status": "active",
+        "balance": 62925.99,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2025-03-08",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_high-yield",
+        "product_id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+        "opened_date": "2021-01-10",
+        "status": "active",
+        "balance": 24746.65,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "graduated from university",
+      "had a child recently"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "login",
+        "severity": "medium",
+        "message": "Multiple failed login attempts detected.",
+        "alert_date": "2024-03-09",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-24",
+    "devices": [
+      "Windows"
+    ],
+    "app_sessions": 91,
+    "recent_searches": [
+      "Update personal information",
+      "Available insurance",
+      "Bank transfer"
+    ]
+  }
+}

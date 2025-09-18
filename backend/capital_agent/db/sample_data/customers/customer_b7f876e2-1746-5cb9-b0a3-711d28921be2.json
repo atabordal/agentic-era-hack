@@ -1,0 +1,83 @@
+{
+  "customer_id": "b7f876e2-1746-5cb9-b0a3-711d28921be2",
+  "personal": {
+    "full_name": "Cynthia Butler",
+    "dob": "1949-10-24",
+    "age": 75,
+    "gender": "female",
+    "contact": {
+      "email": "ingramjill@example.com",
+      "phone": "(405)385-2772"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "43030 Mahoney Passage Suite 874",
+    "city": "Port Deborahport",
+    "state": "Minnesota",
+    "zip": "06766",
+    "country": "Tonga"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 124000,
+    "credit_score": 641,
+    "accounts": [
+      "GB82CQRQ88067065405153"
+    ],
+    "products": [
+      {
+        "product_name": "life insurance_variable",
+        "product_id": "cc368049-b901-57ef-a5a4-4ab2860b9a5d",
+        "opened_date": "2021-06-07",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_joint",
+        "product_id": "a0640ba8-ff33-5d77-a0d7-1a366be9f9e9",
+        "opened_date": "2025-02-27",
+        "status": "inactive",
+        "balance": 907.45,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_tax-free",
+        "product_id": "31da2e97-0a8d-500b-9601-a38536fb8e5b",
+        "opened_date": "2023-10-10",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "got married"
+    ]
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-02",
+    "devices": [
+      "MacOS",
+      "Linux"
+    ],
+    "app_sessions": 37,
+    "recent_searches": [
+      "Transaction history",
+      "Bank transfer",
+      "Available insurance",
+      "Update personal information"
+    ]
+  }
+}

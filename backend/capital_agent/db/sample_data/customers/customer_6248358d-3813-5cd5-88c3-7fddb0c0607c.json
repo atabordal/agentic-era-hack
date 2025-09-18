@@ -1,0 +1,94 @@
+{
+  "customer_id": "6248358d-3813-5cd5-88c3-7fddb0c0607c",
+  "personal": {
+    "full_name": "Robin Adams",
+    "dob": "1991-11-19",
+    "age": 33,
+    "gender": "male",
+    "contact": {
+      "email": "pbruce@example.com",
+      "phone": "001-218-303-3974"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "902 Smith Fords Apt. 614",
+    "city": "New John",
+    "state": "Missouri",
+    "zip": "89241",
+    "country": "Ukraine"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "email",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 26000,
+    "credit_score": 573,
+    "accounts": [
+      "GB25OSHW34101666870021"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_secured",
+        "product_id": "f53276b9-4bcb-5446-8816-cf8cb3d33de7",
+        "opened_date": "2024-01-31",
+        "status": "inactive",
+        "balance": 518.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_variable-rate",
+        "product_id": "16a0757e-9023-54e6-8420-fa9927bd6ca9",
+        "opened_date": "2021-05-18",
+        "status": "active",
+        "balance": 66016.89,
+        "currency": "USD"
+      },
+      {
+        "product_name": "checking account_premium",
+        "product_id": "8214f336-dd26-54e0-96b4-4dd281f0d47f",
+        "opened_date": "2023-11-18",
+        "status": "active",
+        "balance": 35661.29,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_fixed-term",
+        "product_id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+        "opened_date": "2024-02-28",
+        "status": "active",
+        "balance": 76497.96,
+        "currency": "USD"
+      }
+    ],
+    "life_events": []
+  },
+  "loans": [],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "AML",
+        "severity": "high",
+        "message": "High fraud risk detected. Review account activity.",
+        "alert_date": "2024-02-12",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "high"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-02",
+    "devices": [
+      "Windows",
+      "Linux"
+    ],
+    "app_sessions": 45,
+    "recent_searches": [
+      "Account statement"
+    ]
+  }
+}

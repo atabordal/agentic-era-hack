@@ -1,0 +1,114 @@
+{
+  "customer_id": "ecde0bd4-0ad0-5929-afed-a5af4ded729a",
+  "personal": {
+    "full_name": "Ryan Harvey",
+    "dob": "1959-04-04",
+    "age": 66,
+    "gender": "male",
+    "contact": {
+      "email": "jeffrey42@example.com",
+      "phone": "001-778-281-9148"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "361 Kenneth Bypass Suite 451",
+    "city": "Grimesville",
+    "state": "Wyoming",
+    "zip": "31557",
+    "country": "Cote d'Ivoire"
+  },
+  "crm": {
+    "segment": "basic",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "de",
+    "app_usage_frequency": "medium"
+  },
+  "financials": {
+    "income": 84000,
+    "credit_score": 453,
+    "accounts": [
+      "GB72EGMR87676772190340"
+    ],
+    "products": [
+      {
+        "product_name": "credit card_business",
+        "product_id": "3c2d4ab5-dace-5f56-866a-5c643bd8ded2",
+        "opened_date": "2023-10-05",
+        "status": "inactive",
+        "balance": 3394.49,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_mutual",
+        "product_id": "adcdc245-3f81-56c3-a61b-c2c0a38b3461",
+        "opened_date": "2020-10-14",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_interest-only",
+        "product_id": "b5b366e4-7905-5a04-a2b9-d6658a190bcb",
+        "opened_date": "2024-10-29",
+        "status": "active",
+        "balance": 33639.38,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "got married"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "b5ab74dc-64c6-5973-888e-3b111b4363d8",
+      "loan_date": [
+        "2023-09-09"
+      ],
+      "amount": 33516.99,
+      "balance": 33516.99,
+      "status": "pending",
+      "interest_rate": 5.34,
+      "currency": "USD"
+    },
+    {
+      "loan_application_id": "8761c4e7-c81b-571f-a847-bf82c01d4de9",
+      "loan_date": [
+        "2024-05-07"
+      ],
+      "amount": 33146.68,
+      "balance": 0.0,
+      "status": "denied",
+      "interest_rate": 2.81,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [
+      {
+        "type": "KYC",
+        "severity": "medium",
+        "message": "Customer identity verification pending.",
+        "alert_date": "2024-04-27",
+        "resolved": true
+      }
+    ],
+    "overall_risk_profile": "medium"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-25",
+    "devices": [
+      "iOS",
+      "Windows",
+      "MacOS"
+    ],
+    "app_sessions": 49,
+    "recent_searches": [
+      "Account statement",
+      "Transaction history",
+      "Bank transfer"
+    ]
+  }
+}

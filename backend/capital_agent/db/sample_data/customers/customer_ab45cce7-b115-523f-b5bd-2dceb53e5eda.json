@@ -1,0 +1,94 @@
+{
+  "customer_id": "ab45cce7-b115-523f-b5bd-2dceb53e5eda",
+  "personal": {
+    "full_name": "Michael Carlson",
+    "dob": "1992-05-28",
+    "age": 33,
+    "gender": "male",
+    "contact": {
+      "email": "harrellkenneth@example.net",
+      "phone": "793.625.2880x95701"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "39117 Tiffany Place",
+    "city": "East Donna",
+    "state": "Oklahoma",
+    "zip": "22144",
+    "country": "Estonia"
+  },
+  "crm": {
+    "segment": "standard",
+    "contact_preference": "sms",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 63000,
+    "credit_score": 846,
+    "accounts": [
+      "GB34QIRA18451462704828"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_joint",
+        "product_id": "a0640ba8-ff33-5d77-a0d7-1a366be9f9e9",
+        "opened_date": "2023-12-24",
+        "status": "inactive",
+        "balance": 2267.05,
+        "currency": "USD"
+      },
+      {
+        "product_name": "savings account_fixed-term",
+        "product_id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+        "opened_date": "2023-12-14",
+        "status": "active",
+        "balance": 37647.92,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_index",
+        "product_id": "4296c92c-bc80-5997-b265-0317770c21ef",
+        "opened_date": "2024-09-08",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "bought a house",
+      "got married"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "4a407f39-c617-5462-a0fb-ca5522acbe10",
+      "loan_date": [
+        "2024-04-21"
+      ],
+      "amount": 19593.32,
+      "balance": 0.0,
+      "status": "closed",
+      "interest_rate": 10.58,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-08-27",
+    "devices": [
+      "Android"
+    ],
+    "app_sessions": 5,
+    "recent_searches": [
+      "Available insurance",
+      "Loan application",
+      "Bank transfer"
+    ]
+  }
+}

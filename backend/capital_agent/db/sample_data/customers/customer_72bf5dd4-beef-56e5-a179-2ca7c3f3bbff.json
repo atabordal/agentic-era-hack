@@ -1,0 +1,97 @@
+{
+  "customer_id": "72bf5dd4-beef-56e5-a179-2ca7c3f3bbff",
+  "personal": {
+    "full_name": "Dennis Moody",
+    "dob": "1996-06-26",
+    "age": 29,
+    "gender": "male",
+    "contact": {
+      "email": "vincent77@example.org",
+      "phone": "+1-606-259-4013x990"
+    }
+  },
+  "addresses": {
+    "type": "billing",
+    "street": "8742 Walters Overpass",
+    "city": "South Michaelmouth",
+    "state": "Massachusetts",
+    "zip": "88336",
+    "country": "Bosnia and Herzegovina"
+  },
+  "crm": {
+    "segment": "premium",
+    "contact_preference": "phone",
+    "last_interaction": "2025-09-15",
+    "preferred_language": "es",
+    "app_usage_frequency": "low"
+  },
+  "financials": {
+    "income": 131000,
+    "credit_score": 301,
+    "accounts": [
+      "GB32RHUE42102499471746"
+    ],
+    "products": [
+      {
+        "product_name": "checking account_student",
+        "product_id": "0c5d7bc4-57e1-55d3-90d0-78fd148797f8",
+        "opened_date": "2022-05-22",
+        "status": "closed",
+        "balance": 0.0,
+        "currency": "USD"
+      },
+      {
+        "product_name": "investment fund_hedge",
+        "product_id": "762c1512-4b86-57f2-b5a1-b70abc825582",
+        "opened_date": "2024-04-27",
+        "status": "inactive",
+        "balance": 3031.04,
+        "currency": "USD"
+      },
+      {
+        "product_name": "mortgage_fixed-rate",
+        "product_id": "7976bcca-9b75-54a1-874e-38a050783b82",
+        "opened_date": "2021-09-06",
+        "status": "inactive",
+        "balance": 4497.52,
+        "currency": "USD"
+      }
+    ],
+    "life_events": [
+      "bought a house",
+      "had a child recently"
+    ]
+  },
+  "loans": [
+    {
+      "loan_application_id": "0e906c5a-aa29-500d-8d15-899e0fab038b",
+      "loan_date": [
+        "2023-07-06"
+      ],
+      "amount": 4428.72,
+      "balance": 4428.72,
+      "status": "pending",
+      "interest_rate": 9.72,
+      "currency": "USD"
+    }
+  ],
+  "fraud": {
+    "alerts": [],
+    "overall_risk_profile": "low"
+  },
+  "digital_activity": {
+    "last_login": "2025-09-05",
+    "devices": [
+      "iOS",
+      "Windows",
+      "MacOS"
+    ],
+    "app_sessions": 40,
+    "recent_searches": [
+      "Loan application",
+      "Available insurance",
+      "Update personal information",
+      "Transaction history"
+    ]
+  }
+}

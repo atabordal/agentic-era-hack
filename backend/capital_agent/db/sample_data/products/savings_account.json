@@ -1,0 +1,26 @@
+{
+  "savings account_high-yield": {
+    "id": "72c6c608-7bdb-572b-9f6f-ab2e086feff2",
+    "type": "savings account",
+    "subtype": "high-yield",
+    "description": "A savings account offering higher interest rates."
+  },
+  "savings account_regular": {
+    "id": "7b79a789-49e0-564d-92c5-9e3418a9d8cc",
+    "type": "savings account",
+    "subtype": "regular",
+    "description": "Standard savings account with basic interest."
+  },
+  "savings account_fixed-term": {
+    "id": "faf7ee6a-064c-51a4-8eb3-652cecf195a6",
+    "type": "savings account",
+    "subtype": "fixed-term",
+    "description": "Savings account with fixed term and interest rate."
+  },
+  "savings account_tax-free": {
+    "id": "31da2e97-0a8d-500b-9601-a38536fb8e5b",
+    "type": "savings account",
+    "subtype": "tax-free",
+    "description": "Savings account with tax-free interest earnings."
+  }
+}
